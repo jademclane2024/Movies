@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Search</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<h1>Movie Search</h1>
+<form th:fragment="searchForm(value)" action="/search" method="get">
+    <input type="text" id="title" name="title" placeholder="Movie title" th:value="${value}" required>
+    <button type="submit">Search</button>
+</form>
+</body>
+</html>

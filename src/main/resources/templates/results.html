@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Results</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<h1>Results for "<span th:text="${title}"></span>"</h1>
+
+<form th:replace="~{index :: searchForm(${title})}"></form>
+
+<p th:if="${#lists.isEmpty(movies)}" class="back">No movies found.</p>
+
+<div class="movies">
+    <div class="card" th:each="movie : ${movies}">
+        <img th:if="${movie.poster_path != null}"
+             th:src="'https://image.tmdb.org/t/p/w440_and_h660_face' + ${movie.poster_path}"
+             th:alt="${movie.title}">
+        <div class="no-poster" th:if="${movie.poster_path == null}">No poster</div>
+        <div class="info">
+            <h3 th:text="${movie.title}"></h3>
+            <p class="date" th:text="${movie.release_date}">unknown</p>
+            <p class="overview" th:text="${movie.overview}"></p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,4 +1,3 @@
-
 package edu.kirkwood;
 
 import edu.kirkwood.dao.sql.SQLDestinationDAO;
@@ -17,14 +16,13 @@ public class MyDataApplication {
         SpringApplication.run(MyDataApplication.class, args);
     }
 
-
-    @Bean
-    CommandLineRunner run(SQLMovieDAO movieDAO, SQLDestinationDAO destinationDAO) {
-        return args -> {
-            Messages.hello();
-            MainMenu.show(movieDAO, destinationDAO);
-            Messages.goodbye();
-        };
-    }
+//    @Bean
+//    CommandLineRunner run(SQLMovieDAO movieDAO, SQLDestinationDAO destinationDAO) {
+//        return args -> {
+//            Messages.hello();
+//            MainMenu.show(movieDAO, destinationDAO);
+//            Messages.goodbye();
+//        };
+//    }
 }
 

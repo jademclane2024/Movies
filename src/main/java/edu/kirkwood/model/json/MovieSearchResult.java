@@ -7,6 +7,11 @@ public class MovieSearchResult {
     private String title;
     private String overview;
     private LocalDate release_date;
+    private String poster_path;
+
+    public String getPoster_path() {
+        return poster_path;
+    }
 
     public String getId() {
         return id;

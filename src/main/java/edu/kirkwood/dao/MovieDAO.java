@@ -1,5 +1,6 @@
 package edu.kirkwood.dao;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public interface MovieDAO<T> {

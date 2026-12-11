@@ -11,7 +11,7 @@ public class MovieDAOFactory {
 
     static {
         try(
-                InputStream input = MovieDAOFactory.class.getClassLoader().getResourceAsStream("application.properties");
+            InputStream input = MovieDAOFactory.class.getClassLoader().getResourceAsStream("application.properties");
         ) {
             if(input == null) {
                 System.out.println("Unable to find application.properties");

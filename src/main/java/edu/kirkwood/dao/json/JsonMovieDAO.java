@@ -30,7 +30,7 @@ public class JsonMovieDAO implements MovieDAO<MovieSearchResult> {
     @Override
     public List<MovieSearchResult> search(String title) {
         String responseBody = fetchRawData(title);
-        //prettyPrintResponse(responseBody);
+        // prettyPrintResponse(responseBody);
         Gson gson = new GsonBuilder()
                 .registerTypeAdapter(LocalDate.class, new JsonTypeAdapter.LocalDateDeserializer())
                 .create();
